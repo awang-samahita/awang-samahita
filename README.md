@@ -2,7 +2,8 @@
  
 # Awang Samahita Bhumi
  
-**Undergraduate Student · Fine Arts · Universitas Negeri Yogyakarta**
+**Undergraduate Student · Fine Arts**
+**Universitas Negeri Yogyakarta**
  
 *Curious by nature, learning by building, and working.*
  
